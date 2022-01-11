@@ -1,6 +1,6 @@
 
 
-# qdecoder简介
+# 关于QDecoder
 
 高性能Oracle日志解析订阅工具QDecoder在 [docker hub](https://hub.docker.com/r/woqutech/qdecoder) 和 [github](https://github.com/woqutech/qdecoder)对外免费正式发布。
 
