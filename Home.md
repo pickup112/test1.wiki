@@ -57,6 +57,7 @@ QDecoder采用跟[阿里巴巴mysql日志同步工具Canal](https://github.com/a
 * 邮箱：qdecoder@woqutech.com
 * [github issue](https://github.com/woqutech/qdecoder/issues)
 * 微信群：QDecoder社区版交流
+
 ![二维码](https://qplus-download.obs.cn-east-3.myhuaweicloud.com/client/qdecoder_wechat_group.jpg)
 
 # 未来
