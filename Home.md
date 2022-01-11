@@ -11,7 +11,7 @@ QDecoder社区版免费发布，功能和企业版保持一致。如果客户或
 QDecoder 可以跟Debezium/CloudCanal/Confluent集成，形成多数据源数据订阅端
 QDecoder可以集成到Flink/Spark中，为大数据平台、AI等提供实时流式数据
 
-![qdecoder-scene](https://qplus-download.obs.cn-east-3.myhuaweicloud.com/client/qdecoder_arch.png)
+![qdecoder-scene](https://qplus-download.obs.cn-east-3.myhuaweicloud.com/client/qdecoder_scene.png)
 
 QDecoder架构图如下
 
