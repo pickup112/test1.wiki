@@ -1,4 +1,4 @@
-[toc]
+
 
 # qdecoder简介
 
@@ -53,9 +53,10 @@ QDecoder采用跟[阿里巴巴mysql日志同步工具Canal](https://github.com/a
 
 # 联系方式
 用户可以通过微信群、邮箱和github issue来联系和获取社区支持。
-* 微信群：QDecoder社区版交流，![二维码](https://qplus-download.obs.cn-east-3.myhuaweicloud.com/client/qdecoder_wechat_group.jpg)
 * 邮箱：qdecoder@woqutech.com
 * [github issue](https://github.com/woqutech/qdecoder/issues)
+* 微信群：QDecoder社区版交流
+![二维码](https://qplus-download.obs.cn-east-3.myhuaweicloud.com/client/qdecoder_wechat_group.jpg)
 
 # 未来
 沃趣科技将结合实际场景和最佳实践，推出数据迁移和订阅的相关文章，基于QDecoder：
